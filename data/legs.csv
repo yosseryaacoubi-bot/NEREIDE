@@ -1,0 +1,7 @@
+leg_id,route_id,from_port,to_port,distance_nm,dep_h,arr_h,max_duration_h,v_required_kn,distance_source
+L1,R1,LIV,CAG,317.1,0,18,18,17.6,searoute
+L2,R1,CAG,PMO,207.1,25,39,14,14.8,searoute
+L3,R1,PMO,MLA,259.9,47,63,16,16.2,searoute
+L4,R1,MLA,BCN,679.0,71,110,39,17.4,searoute
+L5,R1,BCN,MRS,190.4,120,134,14,13.6,searoute
+L6,R1,MRS,LIV,253.8,142,157,15,16.9,searoute

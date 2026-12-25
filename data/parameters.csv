@@ -1,0 +1,18 @@
+param_id,value,unit,statut,source,name
+S1:length_m,333.3,m,vérifié,MSC Cruises ; CruiseMapper,length_m
+S1:beam_m,37.92,m,vérifié,MSC Cruises,beam_m
+S1:gt,137936.0,GT,vérifié,Travel Weekly ; CruiseMapper,gt
+S1:passengers,3274.0,pers.,hypothèse de scénario,Occupation double retenue pour le scénario,passengers
+S1:passengers_max,4363.0,pers.,à confirmer,Capacité maximale ; vérifier la fiche constructeur,passengers_max
+S1:v_max_kn,23.0,kn,vérifié,Vitesse maximale annoncée par MSC,v_max_kn
+S1:v_ref_kn,23.0,kn,hypothèse,Vitesse de référence retenue pour le calibrage simplifié du modèle,v_ref_kn
+S1:p_prop_ref_kw,40400.0,kW,à confirmer,Puissance de propulsion de référence retenue provisoirement,p_prop_ref_kw
+S1:draft_m,8.45,m,à confirmer,Tirant d'eau à vérifier dans une fiche technique fiable,draft_m
+S1:v_service_kn,21.0,kn,hypothèse,Vitesse de service retenue pour le scénario,v_service_kn
+S1:v_min_kn,12.0,kn,hypothèse,Vitesse minimale retenue pour le modèle,v_min_kn
+S1:p_hotel_kw,6000.0,kW,hypothèse,Charge hôtelière moyenne supposée,p_hotel_kw
+S1:sfoc_g_kwh,190.0,g/kWh,hypothèse,Consommation spécifique moyenne supposée,sfoc_g_kwh
+S1:hs_threshold_m,1.5,m,hypothèse,Seuil de sensibilité météo ; pas une limite universelle de sécurité,hs_threshold_m
+S1:co2_t_per_t_fuel,3.206,t/t,à documenter,Facteur d'émission retenu pour le combustible,co2_t_per_t_fuel
+S1:distances,,nm,estimation,"searoute : routes indicatives, non certifiées pour la navigation",distances
+S1:horaires,,h,à documenter,Horaires du scénario de croisière 3–10 novembre 2026,horaires

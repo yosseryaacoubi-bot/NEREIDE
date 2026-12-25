@@ -1,0 +1,7 @@
+scenario,statut,carburant_t,CO2_t,cout_keur,duree_h,risque,satisfaction_pts,vitesse_moy_kn,carburant_vs_ref_%
+0. Référence : vitesse de service constante (21 kn),faisable,719.46,2306.58,503.62,154.09,144.6,18.39,21.0,0.0
+"1. Horaires publiés, vitesse optimisée (δ = 0 h)",faisable,518.56,1662.5,362.99,157.0,186.2,10.59,16.44,-27.92
+2. Flexibilité horaire δ = 2 h,faisable,450.72,1445.01,315.5,161.0,208.56,3.06,14.57,-37.35
+3. Idem + mesure PSSA volontaire (13 kn),faisable,452.53,1450.81,316.77,161.0,208.0,2.96,14.57,-37.1
+4. Multi-objectif équilibré (δ = 2 h),faisable,705.43,2261.62,493.8,149.71,145.78,19.09,20.79,-1.95
+5. Priorité confort / sécurité (δ = 2 h),faisable,714.44,2290.5,500.11,151.18,145.44,20.96,20.92,-0.7

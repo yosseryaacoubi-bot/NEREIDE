@@ -1,0 +1,10 @@
+leg_id,zone_id,share,statut
+L1,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L2,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L3,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L4,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L5,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L6,RZ1,1.0,couverture de la zone Med SOx ECA dans le scénario
+L1,RZ2,0.5,hypothèse provisoire - calcul SIG en attente
+L5,RZ2,0.8,hypothèse provisoire - calcul SIG en attente
+L6,RZ2,0.5,hypothèse provisoire - calcul SIG en attente

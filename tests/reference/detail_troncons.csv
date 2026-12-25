@@ -1,0 +1,19 @@
+leg,trajet,distance_nm,duree_h,vitesse_kn,v_requise_kn,hs_moy_m,hs_max_m,carburant_t,co2_t,scenario
+L1,Livorno → Cagliari,317.1,18.0,17.62,17.62,0.6,0.76,83.28,266.99,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L2,Cagliari → Palerme,207.1,14.0,14.79,14.79,1.52,1.72,46.53,149.19,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L3,Palerme → La Valette,259.9,16.0,16.24,16.24,0.61,0.74,61.99,198.73,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L4,La Valette → Barcelone,679.0,39.0,17.41,17.41,0.75,1.36,176.5,565.85,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L5,Barcelone → Marseille,190.4,14.0,13.6,13.6,0.94,1.16,38.77,124.29,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L6,Marseille → Livorno,253.8,15.0,16.92,16.92,1.15,1.52,64.76,207.62,"1. Horaires publiés, vitesse optimisée (δ = 0 h)"
+L1,Livorno → Cagliari,317.1,21.38,14.83,17.62,0.6,0.76,68.87,220.78,2. Flexibilité horaire δ = 2 h
+L2,Cagliari → Palerme,207.1,14.15,14.63,14.79,1.52,1.72,46.05,147.64,2. Flexibilité horaire δ = 2 h
+L3,Palerme → La Valette,259.9,17.47,14.88,16.24,0.61,0.74,56.61,181.49,2. Flexibilité horaire δ = 2 h
+L4,La Valette → Barcelone,679.0,43.0,15.79,17.41,0.75,1.36,157.64,505.38,2. Flexibilité horaire δ = 2 h
+L5,Barcelone → Marseille,190.4,15.87,12.0,13.6,0.94,1.16,35.84,114.92,2. Flexibilité horaire δ = 2 h
+L6,Marseille → Livorno,253.8,19.0,13.36,16.92,1.15,1.52,51.36,164.67,2. Flexibilité horaire δ = 2 h
+L1,Livorno → Cagliari,317.1,22.0,14.41,17.62,0.6,0.76,68.61,219.97,3. Idem + mesure PSSA volontaire (13 kn)
+L2,Cagliari → Palerme,207.1,13.91,14.89,14.79,1.52,1.72,46.82,150.11,3. Idem + mesure PSSA volontaire (13 kn)
+L3,Palerme → La Valette,259.9,17.09,15.21,16.24,0.61,0.74,57.83,185.41,3. Idem + mesure PSSA volontaire (13 kn)
+L4,La Valette → Barcelone,679.0,43.0,15.79,17.41,0.75,1.36,157.64,505.38,3. Idem + mesure PSSA volontaire (13 kn)
+L5,Barcelone → Marseille,190.4,15.87,12.0,13.6,0.94,1.16,35.84,114.92,3. Idem + mesure PSSA volontaire (13 kn)
+L6,Marseille → Livorno,253.8,19.0,13.36,16.92,1.15,1.52,51.43,164.89,3. Idem + mesure PSSA volontaire (13 kn)

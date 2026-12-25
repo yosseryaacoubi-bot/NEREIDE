@@ -1,0 +1,2 @@
+ship_id,name,passengers,passengers_max,gt,length_m,beam_m,draft_m,v_service_kn,v_min_kn,v_max_kn,v_ref_kn,p_prop_ref_kw,p_hotel_kw,sfoc_g_kwh
+S1,MSC Splendida,3274,4363,137936,333.3,37.92,8.45,21.0,12.0,23.0,23.0,40400,6000,190

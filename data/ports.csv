@@ -1,0 +1,9 @@
+port_id,name,country,lat,lon,max_draft_m,max_length_m,on_route,data_status
+LIV,Livorno,Italie,43.55,10.3,10.0,340,True,à vérifier (WPI)
+CAG,Cagliari,Italie,39.21,9.11,11.0,340,True,à vérifier (WPI)
+PMO,Palerme,Italie,38.12,13.37,10.0,340,True,à vérifier (WPI)
+MLA,La Valette,Malte,35.9,14.52,12.0,350,True,à vérifier (WPI)
+BCN,Barcelone,Espagne,41.35,2.17,12.0,350,True,à vérifier (WPI)
+MRS,Marseille,France,43.3,5.37,12.0,350,True,à vérifier (WPI)
+MAH,Mahdia,Tunisie,35.51,11.07,6.0,150,False,à vérifier (WPI)
+IBZ,Ibiza,Espagne,38.91,1.45,8.0,280,False,à vérifier (WPI)

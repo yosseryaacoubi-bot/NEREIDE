@@ -1,0 +1,8 @@
+jeu,source,statut,date
+ship / parameters,"Voir parameters.csv (source et statut par paramètre)",mixte,non disponible
+ports,"Notebook ; à vérifier (WPI)",à vérifier,non disponible
+legs (distances),searoute,estimé,non disponible
+legs (horaires),"Scénario de croisière, source à documenter",à documenter,croisière du 2026-11-03 au 2026-11-10
+leg_zone / weather_zones,"Open-Meteo Marine, un point par zone",estimé (modèle),période couverte 2026-11-03 au 2026-11-10 ; date d'extraction non disponible
+regulations,"MARPOL Annexe VI ; OMI",réel (PSSA volontaire),ECA SOx en vigueur le 2025-05-01
+leg_regzone (parts PSSA),Hypothèse du projet,hypothétique,non disponible

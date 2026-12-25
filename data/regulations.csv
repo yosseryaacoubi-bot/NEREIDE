@@ -1,0 +1,4 @@
+reg_id,name,type,speed_limit,speed_limit_min,unit,mandatory,condition,min_gt,statut,source
+R1,"Med SOx ECA : soufre <= 0,10 % m/m ou méthode équivalente approuvée (ex. EGCS)",emission,,,,True,,,réel,MARPOL Annexe VI règle 14 ; entrée en vigueur en Méditerranée le 01/05/2025
+R2,"MARPOL Annexe VI : cadre général (Méditerranée = ECA SOx, pas ECA NOx)",emission,,,,True,,,réel,OMI
+R3,PSSA nord-ouest Méditerranée : recommandation volontaire de réduire la vitesse à 10-13 kn si des cétacés sont détectés ou signalés,vitesse,13.0,10.0,kn,False,cétacés détectés ou signalés,300.0,recommandation volontaire,OMI / mesures associées à la PSSA
